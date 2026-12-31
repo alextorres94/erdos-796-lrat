@@ -7,7 +7,7 @@ The referee asked for LRAT proofs of the n = 92 and n = 99 instances, so that th
 | instance | what it shows | proofs | LRAT size (uncompressed) | xz |
 |---|---|---|---|---|
 | n = 99 | no valid A ⊆ [99] with \|A\| ≥ 74, so g₃(99) = 73 | 1 (whole CNF) | 3.35 GB | 0.70 GB |
-| n = 92 | no valid A ⊆ [92] with \|A\| ≥ 68, so g₃(92) = 67 | 16 cubes | 8.1 GB | 1.72 GB |
+| n = 92 | no valid A ⊆ [92] with \|A\| ≥ 68, so g₃(92) = 67 | 16 cubes | 8.68 GB | 1.81 GB |
 
 These are the same CNFs as in `data/cert_chain.log` and `data/cube_cert.log` of erdos-796. Their SHA-256 prefixes are `be180118567a4e62` (n = 99) and `20dd991f8373012e` (n = 92, before splitting); the 16 cubes have the prefixes listed in `MANIFEST.tsv`. For n = 92 the CNF is split on the elements 12, 30, 24 and 6 (k = 4, as in the original run). The 16 sign patterns cover every assignment, so the CNF is UNSAT once all 16 cubes are.
 

@@ -1,0 +1,16 @@
+c100_014.cnf cnf_sha=4c13fc4a5a1cce6a [s UNSATISFIABLE] solve=711s dratKB=422064 [drat-trim s VERIFIED rc=0] check=1012s lratKB=1358364 lrat_sha=5fa788cdf4ebfac7 xzKB=282012 xz=1612s
+c100_011.cnf cnf_sha=492e15135b8e1389 [s UNSATISFIABLE] solve=765s dratKB=487516 [drat-trim s VERIFIED rc=0] check=1207s lratKB=1645964 lrat_sha=263cad43f16ca809 xzKB=339852 xz=1926s
+c100_007.cnf cnf_sha=1f39b54c1e58f2a9 [s UNSATISFIABLE] solve=1020s dratKB=542620 [drat-trim s VERIFIED rc=0] check=1484s lratKB=1789172 lrat_sha=868da0e364681ce4 xzKB=369296 xz=2081s
+c100_006.cnf cnf_sha=e70f42a696494c40 [s UNSATISFIABLE] solve=357s dratKB=235720 [drat-trim s VERIFIED rc=0] check=460s lratKB=804544 lrat_sha=c4738f42dac6f418 xzKB=168928 xz=1015s
+c100_013.cnf cnf_sha=b9af75eee779f9cb [s UNSATISFIABLE] solve=384s dratKB=361928 [drat-trim s VERIFIED rc=0] check=772s lratKB=1204032 lrat_sha=a7c4ab820d7952be xzKB=250180 xz=1527s
+c100_005.cnf cnf_sha=55b2ad013a277a51 [s UNSATISFIABLE] solve=278s dratKB=222764 [drat-trim s VERIFIED rc=0] check=425s lratKB=788412 lrat_sha=eafd529c1517f668 xzKB=164804 xz=1004s
+c100_012.cnf cnf_sha=07042da5120f6fb8 [s UNSATISFIABLE] solve=164s dratKB=160724 [drat-trim s VERIFIED rc=0] check=302s lratKB=576188 lrat_sha=0f33c6c1fc3b837e xzKB=120852 xz=726s
+c100_010.cnf cnf_sha=48bb66b94e6f9f99 [s UNSATISFIABLE] solve=330s dratKB=192792 [drat-trim s VERIFIED rc=0] check=371s lratKB=689024 lrat_sha=5afba3fd06febb0d xzKB=142520 xz=781s
+c100_003.cnf cnf_sha=f8e6ff0feed8f58d [s UNSATISFIABLE] solve=236s dratKB=150148 [drat-trim s VERIFIED rc=0] check=312s lratKB=550896 lrat_sha=c9a51bd435513695 xzKB=113632 xz=656s
+c100_015.cnf cnf_sha=313206e342256bcd [s UNSATISFIABLE] solve=1913s dratKB=888264 [drat-trim s VERIFIED rc=0] check=2463s lratKB=2784332 lrat_sha=fae1c38b44f63955 xzKB=561264 xz=3294s
+c100_002.cnf cnf_sha=a0a6b7338d625766 [s UNSATISFIABLE] solve=93s dratKB=64924 [drat-trim s VERIFIED rc=0] check=105s lratKB=249476 lrat_sha=f8a1c2921ccf14cb xzKB=53048 xz=278s
+c100_004.cnf cnf_sha=c0b157dfab02e005 [s UNSATISFIABLE] solve=52s dratKB=56924 [drat-trim s VERIFIED rc=0] check=57s lratKB=203332 lrat_sha=97d7e989eccf2d64 xzKB=42652 xz=217s
+c100_000.cnf cnf_sha=71cb3ab46c0242ed [s UNSATISFIABLE] solve=9s dratKB=12476 [drat-trim s VERIFIED rc=0] check=7s lratKB=50116 lrat_sha=568f6c5017cec424 xzKB=10672 xz=54s
+c100_001.cnf cnf_sha=8ec454fccf635b6a [s UNSATISFIABLE] solve=46s dratKB=55100 [drat-trim s VERIFIED rc=0] check=50s lratKB=196096 lrat_sha=276cf1b52350bfc0 xzKB=41884 xz=257s
+c100_008.cnf cnf_sha=fedbb77c5e917089 [s UNSATISFIABLE] solve=64s dratKB=47088 [drat-trim s VERIFIED rc=0] check=61s lratKB=178816 lrat_sha=0753749c4f114476 xzKB=38444 xz=231s
+c100_009.cnf cnf_sha=45ecf80b2b7ff822 [s UNSATISFIABLE] solve=162s dratKB=127608 [drat-trim s VERIFIED rc=0] check=160s lratKB=471324 lrat_sha=e73c846f8d0c5de3 xzKB=97064 xz=559s

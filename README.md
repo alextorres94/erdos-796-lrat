@@ -34,7 +34,7 @@ All 33 runs report `s VERIFIED` (`lrat.log` for n = 92 and 99, `lrat_100.log` fo
 
 - `parts/X.lrat.xz.NNN`: each proof, xz-compressed and cut into pieces below 95 MB (GitHub's file limit).
 - `MANIFEST.tsv`: for each instance, the CNF's SHA-256 prefix, the size and SHA-256 prefix of the uncompressed LRAT, and the full SHA-256 of the `.lrat.xz`.
-- `make_cnf.py`: regenerates the 33 CNFs with the generator of erdos-796.
+- `make_cnf.py`: regenerates the CNFs with the generator of erdos-796 and checks each SHA-256 prefix against its logs. By default it builds the 33 instances here. `make_cnf.py ../erdos-796 104 105 108` builds the 170 cube files of the later stages, including the second-level split of six n = 108 cubes.
 - `run_one.sh`, `lrat.log`, `lrat_100.log`: the commands as run, and their logs.
 - `finish.py`: the split and the manifest.
 

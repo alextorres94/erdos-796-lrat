@@ -10,7 +10,9 @@ The referee asked for LRAT proofs, delivered in stages, so that the new range ca
 | n = 99 | no valid A ⊆ [99] with \|A\| ≥ 74, so g₃(99) = 73 | 1 (whole CNF) | 3.35 GB | 0.70 GB | 31 Dec 2026 |
 | n = 100 | no valid A ⊆ [100] with \|A\| ≥ 74, so g₃(100) = 73 | 16 cubes | 13.87 GB | 2.86 GB | 1 Jan 2027 |
 
-The referee checked the first stage (n = 92 and n = 99) with cake_lpr on 1 Jan 2027: all 17 proofs print `s VERIFIED UNSAT`.
+The referee checked both stages with cake_lpr on 1 Jan 2027: n = 92 and n = 99 (17 proofs), then n = 100 (16 proofs), all printing `s VERIFIED UNSAT`.
+
+Later stages are in their own repositories so that each stays near 5 GB: n = 104 (32 cubes, 23.0 GB, 4.8 GB xz) is in [alextorres94/erdos-796-lrat-104](https://github.com/alextorres94/erdos-796-lrat-104).
 
 These are the same CNFs as in `data/cert_chain.log` and `data/cube_cert.log` of erdos-796. Their SHA-256 prefixes are:
 - `be180118567a4e62` for n = 99;

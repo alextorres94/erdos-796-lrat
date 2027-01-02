@@ -12,7 +12,7 @@ The referee asked for LRAT proofs, delivered in stages, so that the new range ca
 
 The referee checked both stages with cake_lpr on 1 Jan 2027: n = 92 and n = 99 (17 proofs), then n = 100 (16 proofs), all printing `s VERIFIED UNSAT`.
 
-Later stages are in their own repositories so that each stays near 5 GB: n = 104 (32 cubes, 23.0 GB, 4.8 GB xz) is in [alextorres94/erdos-796-lrat-104](https://github.com/alextorres94/erdos-796-lrat-104).
+Later stages are in their own repositories so that each stays near 5 GB: n = 104 (32 cubes, 23.0 GB, 4.8 GB xz) is in [alextorres94/erdos-796-lrat-104](https://github.com/alextorres94/erdos-796-lrat-104), which the referee checked on 2 Jan 2027. n = 105 (32 cubes, 39.3 GB, 9.96 GB xz -1) is in [alextorres94/erdos-796-lrat-105a](https://github.com/alextorres94/erdos-796-lrat-105a) (c105_000 to c105_022) and [alextorres94/erdos-796-lrat-105b](https://github.com/alextorres94/erdos-796-lrat-105b) (c105_023 to c105_031).
 
 These are the same CNFs as in `data/cert_chain.log` and `data/cube_cert.log` of erdos-796. Their SHA-256 prefixes are:
 - `be180118567a4e62` for n = 99;
